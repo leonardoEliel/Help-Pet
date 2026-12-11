@@ -1,0 +1,97 @@
+.card 
+{
+ height: 200px;
+ width: 520px;
+ flex: 0 0 580px;
+
+ display: grid;
+ grid-template-columns: 200px 180px min-content;
+ grid-template-rows: 1fr repeat(3, min-content);
+ grid-template-areas:  
+ 'photo name distance'
+ 'photo city distance'
+ 'photo address distance'
+ 'photo num distance';
+ 
+ gap: 4px 10px;
+ padding: 10px;
+
+ background: white;
+ border-radius: 15px;
+ box-shadow: 0px 3px 10px -2px rgba(0,0,0,0.6);
+ transition: transform 0.35s ease;
+}
+
+
+.card:hover 
+{
+ transform: scale(1.02);
+}
+
+
+.link 
+{
+ color: inherit;
+ text-decoration: none;
+}
+
+
+.image
+{
+ width: 200px;
+ height: 100%;
+ grid-area: photo;
+ object-fit: cover;
+ border-radius: 6px;
+}
+
+
+.name 
+{
+ grid-area: name;
+ padding-left: 5px;
+ font-size: 22px;
+ font-weight: 600;
+ font-family: 'Roboto', sans-serif;
+}
+
+
+.distance 
+{ 
+ width: 100px;
+ height: 35px;
+ grid-area: distance;
+ justify-self: end;
+ text-align: center;
+ line-height: 30px;
+ font-weight: bold;
+ font-family: 'Roboto', sans-serif;
+ background-color:  rgba(250, 213, 6, 0.5);
+ border: 3px solid black;
+ border-radius: 15px;
+}
+
+
+.city     
+{ 
+ grid-area: city;
+ margin: 0px; 
+ padding-left: 5px;
+ font-size: 20px;
+}
+
+
+.address  
+{ 
+ grid-area: address;
+ margin: 0px;
+ font-size: 20px;
+}
+
+
+.number      
+{ 
+ grid-area: num;
+ margin: 0px;
+ font-size: 20px;
+}
